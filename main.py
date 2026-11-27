@@ -1,4 +1,8 @@
-"""Autocorrect fail entry: writes one funny line to /output/entry.txt."""
+"""Autocorrect fail entry for make.fun.
+
+Writes one funny line (under 200 characters) to /output/entry.txt.
+The line reads as a real autocorrect slip: one wrong word, big trouble.
+"""
 
 import os
 
